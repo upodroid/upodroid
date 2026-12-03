@@ -4,10 +4,10 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 
 #### 👷 Check out what I'm currently working on
 
-- [kubernetes/perf-tests](https://github.com/kubernetes/perf-tests) - Performance tests and benchmarks (5 days ago)
-- [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) - Code and configuration to manage Kubernetes project infrastructure, including various *.k8s.io sites (6 days ago)
-- [kubernetes/kops](https://github.com/kubernetes/kops) - Kubernetes Operations (kOps) - Production Grade k8s Installation, Upgrades and Management (6 days ago)
-- [kubernetes/test-infra](https://github.com/kubernetes/test-infra) - Test infrastructure for the Kubernetes project. (6 days ago)
+- [kubernetes/perf-tests](https://github.com/kubernetes/perf-tests) - Performance tests and benchmarks (6 days ago)
+- [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) - Code and configuration to manage Kubernetes project infrastructure, including various *.k8s.io sites (1 week ago)
+- [kubernetes/kops](https://github.com/kubernetes/kops) - Kubernetes Operations (kOps) - Production Grade k8s Installation, Upgrades and Management (1 week ago)
+- [kubernetes/test-infra](https://github.com/kubernetes/test-infra) - Test infrastructure for the Kubernetes project. (1 week ago)
 - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) - Production-Grade Container Scheduling and Management (3 weeks ago)
 - [kubernetes-sigs/prow](https://github.com/kubernetes-sigs/prow) - Prow is a Kubernetes based CI/CD system developed to serve the Kubernetes community. This repository contains Prow source code and Hugo sources for Prow documentation site.  (3 weeks ago)
 - [kubernetes/release](https://github.com/kubernetes/release) - Release infrastructure for Kubernetes and related components (1 month ago)
@@ -19,8 +19,8 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 
 - [kubernetes/release](https://github.com/kubernetes/release) ([v0.23.1](https://github.com/kubernetes/release/releases/tag/v0.23.1), 1 week ago) - Release infrastructure for Kubernetes and related components
 - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ([v1.35.11](https://github.com/kubernetes/kubernetes/releases/tag/v1.35.11), 1 week ago) - Production-Grade Container Scheduling and Management
-- [cloudflare/cfssl](https://github.com/cloudflare/cfssl) ([v1.7.2](https://github.com/cloudflare/cfssl/releases/tag/v1.7.2), 1 week ago) - CFSSL: Cloudflare&#39;s PKI and TLS toolkit
-- [etcd-io/etcd](https://github.com/etcd-io/etcd) ([v3.7.4](https://github.com/etcd-io/etcd/releases/tag/v3.7.4), 1 week ago) - Distributed reliable key-value store for the most critical data of a distributed system
+- [cloudflare/cfssl](https://github.com/cloudflare/cfssl) ([v1.7.2](https://github.com/cloudflare/cfssl/releases/tag/v1.7.2), 2 weeks ago) - CFSSL: Cloudflare&#39;s PKI and TLS toolkit
+- [etcd-io/etcd](https://github.com/etcd-io/etcd) ([v3.7.4](https://github.com/etcd-io/etcd/releases/tag/v3.7.4), 2 weeks ago) - Distributed reliable key-value store for the most critical data of a distributed system
 - [kubernetes/kops](https://github.com/kubernetes/kops) ([v1.37.0](https://github.com/kubernetes/kops/releases/tag/v1.37.0), 3 weeks ago) - Kubernetes Operations (kOps) - Production Grade k8s Installation, Upgrades and Management
 - [kubernetes-sigs/gateway-api](https://github.com/kubernetes-sigs/gateway-api) ([v1.7.0](https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.0), 1 month ago) - Repository for the next iteration of composite service (e.g. Ingress) and load balancing APIs.
 - [kubernetes/registry.k8s.io](https://github.com/kubernetes/registry.k8s.io) ([v0.8.1](https://github.com/kubernetes/registry.k8s.io/releases/tag/v0.8.1), 1 month ago) - This project is the repo for registry.k8s.io, the production OCI registry service for Kubernetes&#39; container image artifacts
@@ -28,20 +28,20 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 
 #### 🔨 My recent Pull Requests
 
-- [bump prometheus stack to the latest version](https://github.com/kubernetes/perf-tests/pull/4605) on [kubernetes/perf-tests](https://github.com/kubernetes/perf-tests) (5 days ago)
-- [make ec2 support the same features as gce tests](https://github.com/kubernetes/perf-tests/pull/4604) on [kubernetes/perf-tests](https://github.com/kubernetes/perf-tests) (5 days ago)
-- [scalability: reenable the huge service tests on ec2](https://github.com/kubernetes/kops/pull/19092) on [kubernetes/kops](https://github.com/kubernetes/kops) (6 days ago)
-- [add machine-type flag to create instancegroup command](https://github.com/kubernetes/kops/pull/19091) on [kubernetes/kops](https://github.com/kubernetes/kops) (6 days ago)
-- [reenable the huge service tests on ec2](https://github.com/kubernetes/kops/pull/19090) on [kubernetes/kops](https://github.com/kubernetes/kops) (6 days ago)
-- [add an experimental 5k presubmit for kops](https://github.com/kubernetes/test-infra/pull/38360) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (6 days ago)
-- [create kubernetes/kubernetes-mock staging registries](https://github.com/kubernetes/k8s.io/pull/10257) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (6 days ago)
-- [feat(simple_bucket): support IAM conditions in iam_members](https://github.com/terraform-google-modules/terraform-google-cloud-storage/pull/464) on [terraform-google-modules/terraform-google-cloud-storage](https://github.com/terraform-google-modules/terraform-google-cloud-storage) (6 days ago)
+- [replace our nginx redirector with a wasm redirector](https://github.com/kubernetes/k8s.io/pull/10279) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (1 day ago)
+- [bump prometheus stack to the latest version](https://github.com/kubernetes/perf-tests/pull/4605) on [kubernetes/perf-tests](https://github.com/kubernetes/perf-tests) (6 days ago)
+- [make ec2 support the same features as gce tests](https://github.com/kubernetes/perf-tests/pull/4604) on [kubernetes/perf-tests](https://github.com/kubernetes/perf-tests) (6 days ago)
+- [scalability: reenable the huge service tests on ec2](https://github.com/kubernetes/kops/pull/19092) on [kubernetes/kops](https://github.com/kubernetes/kops) (1 week ago)
+- [add machine-type flag to create instancegroup command](https://github.com/kubernetes/kops/pull/19091) on [kubernetes/kops](https://github.com/kubernetes/kops) (1 week ago)
+- [reenable the huge service tests on ec2](https://github.com/kubernetes/kops/pull/19090) on [kubernetes/kops](https://github.com/kubernetes/kops) (1 week ago)
+- [add an experimental 5k presubmit for kops](https://github.com/kubernetes/test-infra/pull/38360) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (1 week ago)
+- [create kubernetes/kubernetes-mock staging registries](https://github.com/kubernetes/k8s.io/pull/10257) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (1 week ago)
+- [feat(simple_bucket): support IAM conditions in iam_members](https://github.com/terraform-google-modules/terraform-google-cloud-storage/pull/464) on [terraform-google-modules/terraform-google-cloud-storage](https://github.com/terraform-google-modules/terraform-google-cloud-storage) (1 week ago)
 - [make the ec2 addons node bigger](https://github.com/kubernetes/test-infra/pull/38352) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (1 week ago)
-- [modernise gcsweb](https://github.com/kubernetes/test-infra/pull/38350) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (1 week ago)
 
 #### ⭐ Recent Stars
 
-- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) - Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. (today)
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) - Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. (1 day ago)
 - [opentofu/opentofu](https://github.com/opentofu/opentofu) - OpenTofu lets you declaratively manage your cloud infrastructure. (3 years ago)
 - [opentofu/manifesto](https://github.com/opentofu/manifesto) - The OpenTF Manifesto expresses concern over HashiCorp&#39;s switch of the Terraform license from open-source to the Business Source License (BSL) and calls for the tool&#39;s return to a truly open-source license. (3 years ago)
 - [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) - The best way to write secure and reliable applications. Write nothing; deploy nowhere. (3 years ago)
