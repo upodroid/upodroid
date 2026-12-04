@@ -4,12 +4,12 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 
 #### 👷 Check out what I'm currently working on
 
-- [kubernetes/perf-tests](https://github.com/kubernetes/perf-tests) - Performance tests and benchmarks (6 days ago)
+- [kubernetes/perf-tests](https://github.com/kubernetes/perf-tests) - Performance tests and benchmarks (1 week ago)
 - [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) - Code and configuration to manage Kubernetes project infrastructure, including various *.k8s.io sites (1 week ago)
 - [kubernetes/kops](https://github.com/kubernetes/kops) - Kubernetes Operations (kOps) - Production Grade k8s Installation, Upgrades and Management (1 week ago)
 - [kubernetes/test-infra](https://github.com/kubernetes/test-infra) - Test infrastructure for the Kubernetes project. (1 week ago)
-- [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) - Production-Grade Container Scheduling and Management (3 weeks ago)
-- [kubernetes-sigs/prow](https://github.com/kubernetes-sigs/prow) - Prow is a Kubernetes based CI/CD system developed to serve the Kubernetes community. This repository contains Prow source code and Hugo sources for Prow documentation site.  (3 weeks ago)
+- [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) - Production-Grade Container Scheduling and Management (4 weeks ago)
+- [kubernetes-sigs/prow](https://github.com/kubernetes-sigs/prow) - Prow is a Kubernetes based CI/CD system developed to serve the Kubernetes community. This repository contains Prow source code and Hugo sources for Prow documentation site.  (4 weeks ago)
 - [kubernetes/release](https://github.com/kubernetes/release) - Release infrastructure for Kubernetes and related components (1 month ago)
 - [kubernetes/org](https://github.com/kubernetes/org) - Meta configuration for Kubernetes Github Org (1 month ago)
 - [kubernetes/registry.k8s.io](https://github.com/kubernetes/registry.k8s.io) - This project is the repo for registry.k8s.io, the production OCI registry service for Kubernetes&#39; container image artifacts (1 month ago)
@@ -17,7 +17,7 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 
 #### 🔭 Latest releases I've contributed to
 
-- [kubernetes/release](https://github.com/kubernetes/release) ([v0.23.1](https://github.com/kubernetes/release/releases/tag/v0.23.1), 1 week ago) - Release infrastructure for Kubernetes and related components
+- [kubernetes/release](https://github.com/kubernetes/release) ([v0.24.0](https://github.com/kubernetes/release/releases/tag/v0.24.0), today) - Release infrastructure for Kubernetes and related components
 - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ([v1.35.11](https://github.com/kubernetes/kubernetes/releases/tag/v1.35.11), 1 week ago) - Production-Grade Container Scheduling and Management
 - [cloudflare/cfssl](https://github.com/cloudflare/cfssl) ([v1.7.2](https://github.com/cloudflare/cfssl/releases/tag/v1.7.2), 2 weeks ago) - CFSSL: Cloudflare&#39;s PKI and TLS toolkit
 - [etcd-io/etcd](https://github.com/etcd-io/etcd) ([v3.7.4](https://github.com/etcd-io/etcd/releases/tag/v3.7.4), 2 weeks ago) - Distributed reliable key-value store for the most critical data of a distributed system
@@ -28,9 +28,9 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 
 #### 🔨 My recent Pull Requests
 
-- [replace our nginx redirector with a wasm redirector](https://github.com/kubernetes/k8s.io/pull/10279) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (1 day ago)
-- [bump prometheus stack to the latest version](https://github.com/kubernetes/perf-tests/pull/4605) on [kubernetes/perf-tests](https://github.com/kubernetes/perf-tests) (6 days ago)
-- [make ec2 support the same features as gce tests](https://github.com/kubernetes/perf-tests/pull/4604) on [kubernetes/perf-tests](https://github.com/kubernetes/perf-tests) (6 days ago)
+- [replace our nginx redirector with a wasm redirector](https://github.com/kubernetes/k8s.io/pull/10279) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (2 days ago)
+- [bump prometheus stack to the latest version](https://github.com/kubernetes/perf-tests/pull/4605) on [kubernetes/perf-tests](https://github.com/kubernetes/perf-tests) (1 week ago)
+- [make ec2 support the same features as gce tests](https://github.com/kubernetes/perf-tests/pull/4604) on [kubernetes/perf-tests](https://github.com/kubernetes/perf-tests) (1 week ago)
 - [scalability: reenable the huge service tests on ec2](https://github.com/kubernetes/kops/pull/19092) on [kubernetes/kops](https://github.com/kubernetes/kops) (1 week ago)
 - [add machine-type flag to create instancegroup command](https://github.com/kubernetes/kops/pull/19091) on [kubernetes/kops](https://github.com/kubernetes/kops) (1 week ago)
 - [reenable the huge service tests on ec2](https://github.com/kubernetes/kops/pull/19090) on [kubernetes/kops](https://github.com/kubernetes/kops) (1 week ago)
@@ -41,7 +41,7 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 
 #### ⭐ Recent Stars
 
-- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) - Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. (1 day ago)
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) - Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. (2 days ago)
 - [opentofu/opentofu](https://github.com/opentofu/opentofu) - OpenTofu lets you declaratively manage your cloud infrastructure. (3 years ago)
 - [opentofu/manifesto](https://github.com/opentofu/manifesto) - The OpenTF Manifesto expresses concern over HashiCorp&#39;s switch of the Terraform license from open-source to the Business Source License (BSL) and calls for the tool&#39;s return to a truly open-source license. (3 years ago)
 - [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) - The best way to write secure and reliable applications. Write nothing; deploy nowhere. (3 years ago)
