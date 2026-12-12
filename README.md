@@ -28,6 +28,8 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 
 #### 🔨 My recent Pull Requests
 
+- [modernise octodns](https://github.com/kubernetes/test-infra/pull/38447) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (today)
+- [Upgrade octodns to a newer version and simplify the configuration](https://github.com/kubernetes/k8s.io/pull/10322) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (today)
 - [drop preset-service-account from all kops jobs](https://github.com/kubernetes/test-infra/pull/38438) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (1 day ago)
 - [patch the fastly ci vcl configuration](https://github.com/kubernetes/k8s.io/pull/10315) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (1 day ago)
 - [cleanup cross project kms grant](https://github.com/kubernetes/k8s.io/pull/10312) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (1 day ago)
@@ -36,8 +38,6 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 - [patch argocd ui bug](https://github.com/kubernetes/k8s.io/pull/10291) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (4 days ago)
 - [bump argocd to v3.6.4 and investigate a bug](https://github.com/kubernetes/k8s.io/pull/10290) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (5 days ago)
 - [bump atlantis to 0.50.0](https://github.com/kubernetes/k8s.io/pull/10288) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (5 days ago)
-- [replace our nginx redirector with a wasm redirector](https://github.com/kubernetes/k8s.io/pull/10279) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (1 week ago)
-- [bump prometheus stack to the latest version](https://github.com/kubernetes/perf-tests/pull/4605) on [kubernetes/perf-tests](https://github.com/kubernetes/perf-tests) (2 weeks ago)
 
 #### ⭐ Recent Stars
 
