@@ -4,15 +4,15 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 
 #### 👷 Check out what I'm currently working on
 
-- [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) - Code and configuration to manage Kubernetes project infrastructure, including various *.k8s.io sites (2 days ago)
-- [kubernetes/test-infra](https://github.com/kubernetes/test-infra) - Test infrastructure for the Kubernetes project. (2 days ago)
+- [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) - Code and configuration to manage Kubernetes project infrastructure, including various *.k8s.io sites (today)
+- [kubernetes/org](https://github.com/kubernetes/org) - Meta configuration for Kubernetes Github Org (today)
+- [kubernetes/test-infra](https://github.com/kubernetes/test-infra) - Test infrastructure for the Kubernetes project. (1 day ago)
 - [kubernetes/registry.k8s.io](https://github.com/kubernetes/registry.k8s.io) - This project is the repo for registry.k8s.io, the production OCI registry service for Kubernetes&#39; container image artifacts (5 days ago)
 - [kubernetes/perf-tests](https://github.com/kubernetes/perf-tests) - Performance tests and benchmarks (2 weeks ago)
 - [kubernetes/kops](https://github.com/kubernetes/kops) - Kubernetes Operations (kOps) - Production Grade k8s Installation, Upgrades and Management (2 weeks ago)
 - [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) - Production-Grade Container Scheduling and Management (1 month ago)
 - [kubernetes-sigs/prow](https://github.com/kubernetes-sigs/prow) - Prow is a Kubernetes based CI/CD system developed to serve the Kubernetes community. This repository contains Prow source code and Hugo sources for Prow documentation site.  (1 month ago)
 - [kubernetes/release](https://github.com/kubernetes/release) - Release infrastructure for Kubernetes and related components (1 month ago)
-- [kubernetes/org](https://github.com/kubernetes/org) - Meta configuration for Kubernetes Github Org (1 month ago)
 - [knative/infra](https://github.com/knative/infra) - Home of Infra (Productivity) that hosts configs for prow and other infrastructure related things. (1 month ago)
 
 #### 🔭 Latest releases I've contributed to
@@ -28,6 +28,9 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 
 #### 🔨 My recent Pull Requests
 
+- [allow community SREs readonly access to argocd](https://github.com/kubernetes/k8s.io/pull/10326) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (today)
+- [remove pr-kubekins from all groups](https://github.com/kubernetes/k8s.io/pull/10325) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (today)
+- [add github teams for argocd rbac](https://github.com/kubernetes/org/pull/6900) on [kubernetes/org](https://github.com/kubernetes/org) (today)
 - [modernise octodns](https://github.com/kubernetes/test-infra/pull/38447) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (1 day ago)
 - [Upgrade octodns to a newer version and simplify the configuration](https://github.com/kubernetes/k8s.io/pull/10322) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (1 day ago)
 - [drop preset-service-account from all kops jobs](https://github.com/kubernetes/test-infra/pull/38438) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (2 days ago)
@@ -35,9 +38,6 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 - [cleanup cross project kms grant](https://github.com/kubernetes/k8s.io/pull/10312) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (2 days ago)
 - [pass in extra squid directives and systemd overrides](https://github.com/robertdebock/ansible-role-squid/pull/18) on [robertdebock/ansible-role-squid](https://github.com/robertdebock/ansible-role-squid) (3 days ago)
 - [refresh cloud IPs for December 2026](https://github.com/kubernetes/registry.k8s.io/pull/343) on [kubernetes/registry.k8s.io](https://github.com/kubernetes/registry.k8s.io) (5 days ago)
-- [patch argocd ui bug](https://github.com/kubernetes/k8s.io/pull/10291) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (5 days ago)
-- [bump argocd to v3.6.4 and investigate a bug](https://github.com/kubernetes/k8s.io/pull/10290) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (6 days ago)
-- [bump atlantis to 0.50.0](https://github.com/kubernetes/k8s.io/pull/10288) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (6 days ago)
 
 #### ⭐ Recent Stars
 
