@@ -17,9 +17,9 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 
 #### 🔭 Latest releases I've contributed to
 
+- [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ([v1.38.0](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0), today) - Production-Grade Container Scheduling and Management
 - [etcd-io/etcd](https://github.com/etcd-io/etcd) ([v3.7.5](https://github.com/etcd-io/etcd/releases/tag/v3.7.5), today) - Distributed reliable key-value store for the most critical data of a distributed system
 - [kubernetes/registry.k8s.io](https://github.com/kubernetes/registry.k8s.io) ([v0.8.2](https://github.com/kubernetes/registry.k8s.io/releases/tag/v0.8.2), 6 days ago) - This project is the repo for registry.k8s.io, the production OCI registry service for Kubernetes&#39; container image artifacts
-- [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ([v1.38.0-rc.1](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.1), 6 days ago) - Production-Grade Container Scheduling and Management
 - [kubernetes/release](https://github.com/kubernetes/release) ([v0.24.1](https://github.com/kubernetes/release/releases/tag/v0.24.1), 1 week ago) - Release infrastructure for Kubernetes and related components
 - [cloudflare/cfssl](https://github.com/cloudflare/cfssl) ([v1.7.2](https://github.com/cloudflare/cfssl/releases/tag/v1.7.2), 3 weeks ago) - CFSSL: Cloudflare&#39;s PKI and TLS toolkit
 - [kubernetes/kops](https://github.com/kubernetes/kops) ([v1.37.0](https://github.com/kubernetes/kops/releases/tag/v1.37.0), 1 month ago) - Kubernetes Operations (kOps) - Production Grade k8s Installation, Upgrades and Management
