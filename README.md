@@ -28,6 +28,7 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 
 #### 🔨 My recent Pull Requests
 
+- [allow hahmadzai at lf to access our aws/gcp accounts](https://github.com/kubernetes/k8s.io/pull/10350) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (today)
 - [allow community SREs readonly access to argocd](https://github.com/kubernetes/k8s.io/pull/10332) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (3 days ago)
 - [add mahamed&#39;s new corp email](https://github.com/kubernetes/k8s.io/pull/10331) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (3 days ago)
 - [readme patches](https://github.com/kubernetes/k8s.io/pull/10327) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (4 days ago)
@@ -37,7 +38,6 @@ My name is Mahamed and I'm a Senior DevOps Engineer and an Opensource Maintainer
 - [modernise octodns](https://github.com/kubernetes/test-infra/pull/38447) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (6 days ago)
 - [Upgrade octodns to a newer version and simplify the configuration](https://github.com/kubernetes/k8s.io/pull/10322) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (6 days ago)
 - [drop preset-service-account from all kops jobs](https://github.com/kubernetes/test-infra/pull/38438) on [kubernetes/test-infra](https://github.com/kubernetes/test-infra) (1 week ago)
-- [patch the fastly ci vcl configuration](https://github.com/kubernetes/k8s.io/pull/10315) on [kubernetes/k8s.io](https://github.com/kubernetes/k8s.io) (1 week ago)
 
 #### ⭐ Recent Stars
 
